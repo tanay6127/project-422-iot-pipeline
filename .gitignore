@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+*.pyc
+outputs/*.db
+data/processed/*.csv
+data/raw/ai4i2020.csv
+data/raw/kafka_sensor_events.jsonl
